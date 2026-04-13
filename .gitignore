@@ -1,0 +1,27 @@
+# Environment
+.env
+*.env
+
+# Runtime-generated data files
+jd_store.json
+interview_responses.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.swp

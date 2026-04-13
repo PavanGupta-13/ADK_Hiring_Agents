@@ -1,0 +1,15 @@
+# ── Google ADK + Gemini ───────────────────────────────────────────────────────
+google-adk>=1.0.0
+google-generativeai>=0.8.0
+
+# ── Chat server ───────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+websockets>=12.0
+
+# ── PDF parsing (install at least one) ───────────────────────────────────────
+pdfplumber>=0.11.0
+PyMuPDF>=1.24.0              # pip name: pymupdf  (imported as fitz)
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0         # load .env for GOOGLE_API_KEY, SMTP_USER, etc.
